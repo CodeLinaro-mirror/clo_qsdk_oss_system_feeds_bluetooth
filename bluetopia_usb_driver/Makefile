@@ -6,10 +6,10 @@ PKG_VERSION:=1
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE:=bluetopia-drivers-3890508aa49701d039879dfa83cde552f938afb2.tar.bz2
+PKG_SOURCE:=bluetopia-drivers-3024a9ed4d1ccd06e2a0731b69e638926614ffca.tar.bz2
 PKG_SOURCE_SUBDIR:=bluetopia-drivers
 PKG_SOURCE_URL:=git://codeaurora.org/external/bluetopia-drivers/linux
-PKG_SOURCE_VERSION:=3890508aa49701d039879dfa83cde552f938afb2
+PKG_SOURCE_VERSION:=3024a9ed4d1ccd06e2a0731b69e638926614ffca
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_SOURCE_SUBDIR)
 
 
